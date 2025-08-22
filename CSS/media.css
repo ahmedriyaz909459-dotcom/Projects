@@ -1,0 +1,146 @@
+@media(max-width:1350px){
+    .home-second{
+        padding: 50px 30px;
+    }
+    .sheik-container{
+        padding: 40px 15px;
+    }
+    .contact-container{
+        padding: 0px 30px ;
+
+    }
+    .footer-slide{
+        padding: 0px 30px;
+    }
+    .footer-upper{
+        /* padding-top:40px ; */
+    }
+}
+  
+@media(max-width:1050px){
+    header ul{
+        padding-bottom: 400px;
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .home-1{
+        background-size: 600px;
+        transition: 2s;
+        transition-duration: 2s;
+    }
+    .sliders{
+        flex-direction: column;
+        padding: 50px 0px;
+    }
+    .sheik-container{
+        flex-direction: column;
+    }
+    .contact-container{
+        flex-direction: column;
+        gap: 40px;
+    }
+
+}
+@media(max-width:800px){
+    .projects-types{
+        max-width: 300px;
+    }
+    .projects-types p{
+        font-size: 14px;
+        padding: 12px 15px;
+    }
+    .projects-2 h3{
+        font-size: 30px;
+    }
+    .content-heading h1{
+        font-size: 30px;
+        line-height: 30px;
+        overflow: hidden;
+    }
+    .footer-upper{
+        flex-wrap: wrap;
+        justify-content: center;
+        /* font-size: ; */
+        /* gap: 20px; */
+    }
+    .footer-content{
+        gap: 20px;
+        padding-bottom: 30px;
+        font-size: 14px;
+    }
+    .footer-footer p{
+        font-size: 12px;
+    }
+
+}
+@media(max-width:858px){
+    .categories-type{
+        padding: 10px 6px;
+        font-size: 12px;
+
+    }
+    .categories-type-2{
+        font-size: 14px;
+    }
+    .slider-button{
+        font-size: 25px;
+    }
+    .slider-button-amenities{
+        font-size: 25px;
+    }
+}
+@media(max-width:600px){
+    .top-section{
+        flex-direction: column;
+        gap: 40px;
+    }
+    .home-1{
+        margin-left: 0;
+    }
+    .categories-type-2{
+        padding: 14px 10px;
+        font-size: 12px;
+    }
+    .search-button{
+        font-size: 12px;
+    }
+    .partners-icons{
+        flex-wrap: wrap;
+        
+        gap: 20px;
+    }
+    .partners-logo {
+        flex: 0 0 50%;
+    }
+    .footer-footer p{
+        font-size: 5px;
+    }
+    .slider-button-amenities div{
+        padding: 5px;
+    }
+    .slider-button-amenities{
+        font-size: 15px;
+    }
+    .slider-button-amenities div:nth-child(2){
+        right: -5px;
+    }
+    .slider-button-amenities div:nth-child(1){
+        left: -5px;
+    }
+    .projects-types p{
+        font-size: 12px;
+    }
+    .slider-button-sheik{
+        margin-left: 0px;
+    }
+}
+@media(max-width:450px){
+    .positioning-sucker{
+        gap: 10px;
+        font-size: 10px;
+    }
+    .positioning-sucker div{
+        padding: 8px 12px;
+        font-size: 10px;
+    }
+}

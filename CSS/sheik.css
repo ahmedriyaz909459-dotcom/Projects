@@ -1,0 +1,105 @@
+*{
+
+}
+.sheik-handshaking{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sheik-container{
+    display: flex;
+    flex-direction: row;
+    padding:60px 0px;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+.sheik-image{
+    max-width: 623px;
+}
+.sheik-image img{
+    width: 100%;
+}
+.sheik-news{
+    max-width: 427px;
+}
+.sheik-para{
+    text-align: start;
+}
+.sheik-para p:nth-child(1){
+    font-size: 16px;
+    font-weight: 500;
+    color: rgba(210, 166, 46, 1);
+    padding-bottom: 6px;
+}
+.sheik-para p:nth-child(2){
+    max-width: 409px;
+    position: relative;
+    font-size: 40px;
+    font-weight: 500;
+    padding-bottom: 25px;
+}
+.sheik-para span{
+    text-decoration: underline;
+    text-decoration-color: rgba(210, 166, 46, 1);
+    text-decoration-thickness: 10px;
+    text-decoration-skip-ink: none;
+    /* text-size-adjust:; */
+    /* text-align: top; */
+    /* text-indent:0cqm; */
+    /* text-overflow:none; */
+    /* text-decoration-line: overline; */
+    /* text-wrap-style: bold; */
+}
+/* .sheik-para div{
+    position: absolute;
+    bottom: 50px;
+    right: 20px;
+    height: 10px;
+    width: 200px;
+    background-color: rgba(210, 166, 46, 1);
+} */
+ .sheik-para p:nth-child(4){
+    width: 336px;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 25px;
+ }
+ .slider-button-sheik{
+    display: flex;
+    justify-content: start;
+    gap: 20px;
+    margin-left: -60px;
+
+ }
+ .slider-button-sheik div{
+    width: 50px;
+    padding: 10px;
+    border: 1px solid black;
+    color: black;
+    border-radius:50% ;
+    background-color: white;
+    
+    /* transition: 0.5s; */
+}
+.slider-button-sheik div:hover{
+    background-color:rgba(11, 11, 137, 1) ;
+    color: white;
+}
+/* .slider-button-sheik div:nth-child(1){
+    position: absolute;
+    left: -25px;
+    bottom: 40%;
+}
+ .slider-button-sheik div:nth-child(2){
+  position: absolute;
+   bottom: 40%;  
+    right: -25px;
+ } */
+  .sheik-trouble{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 100px;
+  }

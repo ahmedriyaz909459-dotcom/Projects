@@ -1,0 +1,128 @@
+.amenities-data{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(243, 241, 235, 1);
+    padding: 30px;
+     
+}
+.amenities-container{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+
+}
+.amenities{
+    color: rgba(203, 171, 80, 1);
+    font-size: 16px;
+    font-weight: 400;
+    padding-bottom:6px ;
+}
+.imagination-beyond{
+    max-width: 640px;
+     
+    font-size: 40px;
+    font-weight: 500;
+    text-align: center;
+    padding-bottom: 40px ;
+}
+.amenities-para{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    gap: 40px;
+    padding-bottom: 40px;
+    text-wrap: wrap;
+    
+
+}
+.amenities-para p{
+     text-align: start;
+     text-wrap: wrap;
+     
+}
+.amenities-para p:nth-child(1){
+    max-width: 470px;
+    width: 100%;
+    font: 500 16px "lexend",sans-serif;
+    line-height: 26px;
+}
+.amenities-para p:nth-child(2){
+    max-width: 500px;
+
+    width: 100%;
+    font: 400 16px "lexend",sans-serif;
+    color: rgba(101, 101, 101, 1);
+    line-height: 26px;
+}
+.amenities-image-section{
+    position: relative;
+    padding-bottom: 20px;
+}
+.amenities-image{
+    max-width: 1280px;
+}
+.amenities-image img{
+    width: 100%;
+
+}
+.slider-button-amenities{
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    gap: 20px;
+    font-size: 40px;
+    
+    /* padding-top: 116px; */
+    /* color: white; */
+    
+}
+.slider-button-amenities div{
+    padding: 10px;
+    border: 1px solid black;
+    color: black;
+    border-radius:50% ;
+    background-color: white;
+    overflow: visible;
+    z-index: 9999;
+    /* transition: 0.5s; */
+}
+.slider-button-amenities div:hover{
+    background-color:rgba(11, 11, 137, 1) ;
+    color: white;
+}
+.slider-button-amenities div:nth-child(1){
+    position: absolute;
+    left: -25px;
+    bottom: 40%;
+}
+ .slider-button-amenities div:nth-child(2){
+  position: absolute;
+   bottom: 40%;  
+    right: -25px;
+ }
+ .amenities-button{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    
+ }
+ .amenities-button button{
+    text-wrap: nowrap;
+    background-color: rgba(11, 11, 137, 1);
+    padding: 17px 25px ;
+    transition: 0.5s;
+    color: white;
+
+ }
+.amenities-button button:hover{
+    color: rgba(17, 17, 17, 1);
+    border: 1px solid rgba(17, 17, 17, 1);
+    background-color: rgba(243, 241, 235, 1) ;
+     
+} 
+

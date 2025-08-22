@@ -1,0 +1,176 @@
+.home-second{
+    
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 0px;
+    background-color: rgba(243, 241, 235, 1);
+}
+.main-container-2{
+    max-width: 1406px;
+    width: 100%;
+    display: flex;
+     
+    flex-direction: column;
+    gap: 40px;
+
+}
+.top-section{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    text-wrap: nowrap;
+}
+.projects-2 h3{
+    font: 500 40px  "lexend", sans-serif;
+
+}
+.projects-types{
+    max-width:498px ;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    gap: 10px;
+    /* padding: 20px; */
+}
+.projects-types p{
+    font: 400 16px "lexend",sans-serif;
+    color:rgba(17, 17, 17, 1)  ;
+    background-color:white ;
+    padding: 13px 30px;
+    text-wrap: nowrap;
+    transition: 0.5s;
+}
+.projects-types p:hover{
+    color: white;
+    background-color: rgba(11, 11, 137, 1);
+    cursor: pointer;
+}
+.projects-types p:active{
+    color: white;
+    background-color: rgba(11, 11, 137, 1);
+}
+.bottom-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 40px;
+
+}
+.villa-types{
+    max-width: 440px;
+    width: 100%;
+    background-color: white;
+    box-shadow: 0px 20px 25px rgba(0, 0, 0, 0.1);
+}
+.villa-view{
+    max-width: 440px;
+    position: relative;
+}
+.villa-view img{
+    width: 100%;
+}
+.villa-view p:nth-child(2){
+    position: absolute;
+    left: 20px ;
+    top: 21px;
+     border-radius: 15px;
+    display: inline-block;
+    background-color: rgba(64, 187, 53, 1);
+    padding: 8px 14.5px;
+    font: 400 12px "lexend",sans-serif;
+
+}
+/* .pseudolistening{
+    position: absolute;
+    bottom: 45px;
+} */
+ /* .villa-view p:nth-child(2),
+.villa-view p:nth-child(3) , 
+.villa-view p:nth-child(4),
+.villa-view p:nth-child(5){
+    background-color: rgba(247, 207, 96, 1);
+    padding: 8px 14.5px;
+    font:  bold 12px "lexend",sans-serif;
+    display: inline-block;
+
+} */
+ /* .pseudolistening{
+    position: absolute;
+    left:20px ;
+    bottom:53px ;
+ }
+ .listener-1{
+    position: absolute;
+    left:20px ;
+    bottom:35px ;
+ }
+ .over-listener{
+    position: absolute;
+    left:20px ;
+    bottom:20px ;
+ }
+  */
+  .positioning-sucker{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    text-wrap: nowrap;
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+  }
+  .positioning-sucker div{
+    background-color: rgba(247, 207, 96, 1);
+    color: black;
+    font:  bold 12px "lexend",sans-serif;
+    padding: 8px 14.5px;
+  }
+  .villa-location{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 30px 20px;
+    border-bottom: solid 1px rgba(229, 229, 229, 1);
+
+
+  }
+  .villa-location p:nth-child(1){
+    font: bold 18px "lexend",sans-serif;
+
+  }
+.villa-location p:nth-child(2){
+    font: 400 14px "lexend",sans-serif;
+
+} 
+.villa-rent{
+    padding: 20px 30px;
+    text-wrap: nowrap;
+    font-size: 18px;
+
+}
+.extra-villa{
+    display: flex;
+    justify-content: center;
+    /* padding: ; */
+}
+.extra-villa div{
+    font-size: 14px;
+    color: white;
+    font-weight: 400;
+    padding: 18px 95px;
+    cursor: pointer;
+    background-color: rgba(11, 11, 137, 1);
+     width: 270px;
+ 
+}
+
+ 
+
+
+
+ 
